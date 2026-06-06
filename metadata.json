@@ -1,0 +1,6 @@
+{
+  "name": "Traffic Sign Recognition System",
+  "description": "An intelligent road safety dashboard featuring real-time AI-powered traffic sign recognition, GIS contextual mapping, and interactive hyperparameter tuning analytics for deep learning models.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
